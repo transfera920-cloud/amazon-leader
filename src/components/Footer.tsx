@@ -6,7 +6,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-slate-950 border-t border-slate-800/80 py-12 text-slate-400 text-xs">
+    <footer className="bg-slate-950 border-t border-slate-800/80 py-6 text-slate-400 text-xs">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center space-y-6">
         {/* Organization & Identity (Centered) */}
         <div className="flex flex-col items-center gap-3">

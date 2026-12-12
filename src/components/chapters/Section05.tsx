@@ -14,7 +14,7 @@ export default function Chapter09() {
   ];
 
   return (
-    <article id="ch-05" className="scroll-mt-20 py-12 border-b border-slate-800">
+    <article id="ch-05" className="scroll-mt-20 py-6 border-b border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mb-8">

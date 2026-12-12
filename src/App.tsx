@@ -16,6 +16,7 @@ import Section06 from "./components/chapters/Section06";
 import SystemSummary from "./components/SystemSummary";
 import ChapterSummary from "./components/ChapterSummary";
 import Footer from "./components/Footer";
+import { SummaryField, FaqAuthor } from "./components/UpgradeSections";
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>("ch-01");
@@ -56,6 +57,7 @@ export default function App() {
       <main id="main-content">
         {/* Single H1 Hero Section */}
         <Hero />
+        <SummaryField />
 
         {/* Chapter Quick Index Navigation Bar */}
         <ChapterNav />
@@ -74,6 +76,7 @@ export default function App() {
         <SystemSummary />
 
         {/* Section 08: Key Takeaways & Core Maxim */}
+        <FaqAuthor />
         <ChapterSummary />
       </main>
 

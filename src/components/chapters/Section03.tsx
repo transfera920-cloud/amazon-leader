@@ -2,7 +2,7 @@ import { AlertTriangle, Activity, HeartCrack, Stethoscope, CheckCircle2 } from "
 
 export default function Chapter05() {
   return (
-    <article id="ch-03" className="scroll-mt-20 py-12 border-b border-slate-800">
+    <article id="ch-03" className="scroll-mt-20 py-6 border-b border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mb-8">
@@ -73,8 +73,8 @@ export default function Chapter05() {
                 <li><strong className="text-white">降低活動強度：</strong>立即卸除重裝，停止走動，換上防風防雨保暖層。</li>
                 <li><strong className="text-white">停止繼續上升：</strong>高度是高山症的催化劑，高山症第一鐵律：絕對不可再增加海拔。</li>
                 <li><strong className="text-white">重新詳細評估：</strong>測量血氧、脈搏、體溫、意識狀態（AVPU量表）。</li>
-                <li><strong className="text-white">必要時果斷撤退：</strong>若休息與保暖後無改善，立即著手安排降高度撤離。</li>
-                <li><strong className="text-white">尋求專業醫療協助：</strong>出現肺水腫（粉紅泡沫痰）或腦水腫（步態失調）立即求援。</li>
+                <li><strong className="text-white">果斷撤退：</strong>停止上升並評估下撤，不要等休息觀察延誤救援。</li>
+                <li><strong className="text-white">立即啟動專業救援：</strong>不管隊員真的或假的走不動，原因不明皆以高山症論定，立即啟動專業救援並評估下撤，其他原因救援啟動後再判別。</li>
               </ol>
             </div>
 
