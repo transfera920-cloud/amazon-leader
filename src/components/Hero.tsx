@@ -19,7 +19,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl font-normal">
-              學習如何管理隊伍、掌握風險，在關鍵時刻做出正確登山決策。
+              登山領隊怎麼帶隊、登山隊伍怎麼管理：分工與壓隊先講清，掌握風險，在關鍵時刻做出正確決策，帶全隊安全回家。
             </p>
 
             {/* Meta Tags / Reading Stats */}
