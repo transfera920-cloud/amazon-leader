@@ -26,6 +26,7 @@ async function run() {
       if (!appHtml.includes(f.q)) throw new Error(`[prerender] visible FAQ missing: ${f.q}`);
       if ((template.split(f.q).length - 1) < 2) throw new Error(`[prerender] FAQ not in both visible and schema: ${f.q}`);
     }
+    if (!template.includes('最慢速度差全隊太多時，必須拆隊，最慢隊友由專人陪同')) throw new Error('[prerender] speed condition missing');
     if ((template.match(/FAQPage/g) || []).length !== 1) throw new Error('[prerender] FAQPage must appear exactly once');
     if ((appHtml.match(/登山隊伍管理常見問題/g) || []).length !== 1) throw new Error('[prerender] visible FAQ heading must appear once');
     if (appHtml.includes('Frequently Asked Questions')) throw new Error('[prerender] duplicate footer FAQ found');
